@@ -4,8 +4,8 @@
 
 On the main screen choose **Camera** or **Screen**, a resolution (720p, 1080p, 4K, or custom), frame rate (15, 30, or 60 fps), and codec. Select a camera when using the camera source. The available camera, encoder and screen-capture configurations depend on the phone; a requested resolution or frame rate may not be supported or achieved.
 
+* **H.264/AVC (default)** uses a video encoder and is the default codec. The optional bitrate is entered in Mbps; leave it blank for automatic selection. Stop the stream before changing codec.
 * **MJPEG** sends JPEG frames. Its quality setting is 10–100 in the app; higher quality usually needs more bandwidth.
-* **H.264 (AVC)** uses a video encoder. The optional bitrate is entered in Mbps; leave it blank for automatic selection. Stop the stream before changing codec.
 
 Tap **Start Streaming** and connect from OBS. Tap **Stop Streaming** or use the foreground-service notification to stop. Streaming is intended to continue in the background or with the screen off, subject to device behavior and Android battery management.
 
