@@ -23,7 +23,7 @@ Check the ongoing service notification, Android permissions, and any manufacture
 
 ## Browser control does not open
 
-Start **Web Control Server** separately in the app and use the displayed `http://` URL and its port. Verify that the browser device can reach the phone, then check firewalls and network isolation. Do not forward the port to the internet: the server has no authentication or TLS. If a remote camera start returns a conflict, open HandyCam using its notification and allow the requested permissions.
+Start **Web Control Server** separately in the app and use the displayed `http://` URL and its port. Verify that the browser device can reach the phone, then check firewalls and network isolation. If a remote camera start returns a conflict, open HandyCam using its notification and allow the requested permissions.
 
 ## Report a problem
 
